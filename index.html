@@ -3,18 +3,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Diverse MAIS</title>
+    <meta name="description" content="Diverse MAIS - Projeto Integrador do Grupo 11 sobre multiculturalismo e diversidade cultural em Toledo-PR.">
+    <title>Diverse MAIS | Grupo 11</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/estilo.css">
     <script src="assets/js/script.js" defer></script>
 </head>
 
 <body>
+<header class="site-header">
+    <nav class="menu" aria-label="Menu principal">
+        <a href="index.html" class="logo">
+            <span class="logo-mark">✦</span>
+            <h1>Diverse <span>MAIS</span></h1>
+        </a>
 
-<header>
-    <nav class="menu">
-        <div class="logo">
-            <h1>Diverse MAIS</h1>
-        </div>
+        <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+
         <ul class="menu-links">
             <li><a href="index.html">Início</a></li>
             <li><a href="#sobre-nos">Sobre Nós</a></li>
@@ -22,312 +29,279 @@
             <li><a href="#tcts">TCTs</a></li>
             <li><a href="cronica.html">Crônica</a></li>
         </ul>
-   <button onclick="toggleTema()" style="padding: 5px 10px; cursor: pointer; border-radius: 5px; border: none; font-weight: bold;">🌙 Noturno</button>
-        <div style="margin-top: 10px;">
-    <span style="color: white; font-weight: bold;">PT</span> | 
-    <a href="en/index.html" style="color: white; font-weight: bold; text-decoration: underline;">EN</a>
+
+        <div class="menu-actions">
+            <button class="btn-tema" onclick="toggleTema()" aria-label="Alternar tema">
+                🌙 <span>Noturno</span>
+            </button>
+            <div class="lang-switch" role="group" aria-label="Selecionar idioma">
+                <span class="active">PT</span>
+                <a href="en/index.html">EN</a>
+            </div>
         </div>
     </nav>
 </header>
 
 <main>
-
-        <!-- ========== CARROSSEL DE IMAGENS ========== -->
-    <section id="banner">
+    <!-- ========== CARROSSEL ========== -->
+    <section id="banner" class="hero" aria-label="Galeria de imagens de Toledo">
         <div class="carrossel">
             <input type="radio" name="slide" id="slide1" checked>
             <input type="radio" name="slide" id="slide2">
             <input type="radio" name="slide" id="slide3">
 
             <div class="carrossel-slides">
-                <div class="slide">
-                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Toledo_-_vista_a%C3%A9rea.jpg/1280px-Toledo_-_vista_a%C3%A9rea.jpg" alt="Banner 1">
-                </div>
-                <div class="slide">
-                    <img src="https://www.toledo.pr.gov.br/sites/default/files/styles/apresentacao_imagens_noticia/public/agenda-2026-08/whatsapp_image_2026-08-17_at_18.14.07.jpeg?itok=kD_vE7TD" alt="Banner 2">
-                </div>
-                <div class="slide">
-                    <img src="https://www.toledo.pr.gov.br/sites/default/files/styles/apresentacao_imagens_noticia/public/2024-11/materia_virada_0.jpg?itok=ClOAj6qH">
-                </div>
+                <figure class="slide">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Toledo_-_vista_a%C3%A9rea.jpg/1280px-Toledo_-_vista_a%C3%A9rea.jpg" alt="Vista aérea da cidade de Toledo, Paraná">
+                    <figcaption>Vista aérea de Toledo - PR</figcaption>
+                </figure>
+                <figure class="slide">
+                    <img src="https://www.toledo.pr.gov.br/sites/default/files/styles/apresentacao_imagens_noticia/public/agenda-2026-08/whatsapp_image_2026-08-17_at_18.14.07.jpeg?itok=kD_vE7TD" alt="Evento cultural em Toledo">
+                    <figcaption>Eventos culturais em Toledo</figcaption>
+                </figure>
+                <figure class="slide">
+                    <img src="https://www.toledo.pr.gov.br/sites/default/files/styles/apresentacao_imagens_noticia/public/2024-11/materia_virada_0.jpg?itok=ClOAj6qH" alt="Virada Cultural de Toledo">
+                    <figcaption>Virada Cultural</figcaption>
+                </figure>
             </div>
 
-            <div class="navegacao">
+            <div class="navegacao" aria-hidden="true">
                 <label for="slide1"></label>
                 <label for="slide2"></label>
                 <label for="slide3"></label>
             </div>
         </div>
-    </section>
-
-   <section id="sobre-nos">
-        <h2>Sobre Nós</h2>
-        <p>
-            Esta seção apresenta a história de vida de cada integrante do
-            Grupo 11. Aqui você encontrará relatos sobre o nascimento,
-            a trajetória escolar, fatos históricos marcantes, o momento
-            atual, as perspectivas futuras e informações sobre o local
-            onde cada uma vive.
-        </p>
-        <p>
-            Cada integrante produziu seu próprio conteúdo de forma
-            autônoma, evidenciando a autoria nos commits do GitHub.
-        </p>
-
-
-        <h3 id="nascimento">Nascimento</h3>
-        <p>
-            Histórias contadas na perspectiva de um familiar, em primeira
-            pessoa do narrador-parente. Cada integrante traz lembranças
-            sobre o dia do seu nascimento, emoções da família e o
-            significado desse momento.
-        </p>
-        <div class="integrantes">
-            <a href="geovana.html#nascimento">Geovana</a>
-            <a href="heloisa.html#nascimento">Heloisa</a>
-            <a href="leticia.html#nascimento">Leticia</a>
-        </div>
-
-        <h3 id="trajetoria">Trajetória escolar</h3>
-        <p>
-            Narrativa em formato de história, com início, desenvolvimento
-            e situação atual. Cada integrante conta sobre as escolas por
-            onde passou, os aprendizados, amizades e desafios ao longo
-            da vida escolar.
-        </p>
-        <div class="integrantes">
-            <a href="geovana.html#trajetoria">Geovana</a>
-            <a href="heloisa.html#trajetoria">Heloisa</a>
-            <a href="leticia.html#trajetoria">Leticia</a>
-        </div>
-
-
-       <h3 id="fato-historico">Fato histórico</h3>
-        <p>
-            Um fato histórico ocorrido na data de nascimento ou em data
-            próxima, com contextualização. Cada integrante pesquisa e
-            apresenta um acontecimento marcante que aconteceu no mundo
-            na época em que nasceu.
-        </p>
-        <div class="integrantes">
-            <a href="geovana.html#fato-historico">Geovana</a>
-            <a href="heloisa.html#fato-historico">Heloisa</a>
-            <a href="leticia.html#fato-historico">Leticia</a>
-        </div>
-
-
-        <h3 id="momento-atual">Momento atual</h3>
-        <p>
-            Perspectiva pessoal sobre a fase atual da trajetória escolar.
-            Cada integrante reflete sobre como está sendo o momento
-            presente, a adaptação à nova escola, as amizades, a rotina
-            de estudos e as experiências que está vivendo.
-        </p>
-        <div class="integrantes">
-            <a href="geovana.html#momento-atual">Geovana</a>
-            <a href="heloisa.html#momento-atual">Heloisa</a>
-            <a href="leticia.html#momento-atual">Leticia</a>
-        </div>
-
-
-        <h3 id="perspectivas">Perspectivas futuras</h3>
-        <p>
-            Reflexão sobre planos e expectativas em relação aos estudos.
-            Cada integrante compartilha seus sonhos, objetivos, cursos
-            de interesse, profissões que pretende seguir e o que espera
-            para o futuro.
-        </p>
-        <div class="integrantes">
-            <a href="geovana.html#perspectivas">Geovana</a>
-            <a href="heloisa.html#perspectivas">Heloisa</a>
-            <a href="leticia.html#perspectivas">Leticia</a>
+        <div class="hero-text">
+            <h2>Diversidade que <em>conecta</em></h2>
+            <p>Histórias, culturas e trajetórias do Grupo 11.</p>
+            <a href="#sobre-nos" class="btn-cta">Conheça o projeto ↓</a>
         </div>
     </section>
 
-<section id="onde-vivemos">
-        <h2>Onde Vivemos</h2>
-        <p>
-            Esta seção apresenta informações sobre os municípios e bairros
-            onde cada integrante do Grupo 11 reside. O conteúdo foi
-            produzido individualmente, a partir de pesquisas e vivências
-            pessoais de cada uma.
-        </p>
+    <!-- ========== SOBRE NÓS ========== -->
+    <section id="sobre-nos" class="secao">
+        <header class="secao-header">
+            <span class="secao-tag">Quem somos</span>
+            <h2>Sobre Nós</h2>
+            <p class="secao-intro">
+                Esta seção apresenta a história de vida de cada integrante do Grupo 11: nascimento,
+                trajetória escolar, fatos históricos, momento atual e perspectivas futuras.
+            </p>
+        </header>
 
-       <h3 id="municipio">Município</h3>
-        <p>
-            Fatos históricos, geográficos, culturais ou curiosidades
-            relevantes sobre o município de residência. Cada integrante
-            pesquisou e escreveu sobre a cidade onde mora, destacando
-            aspectos como economia, cultura, pontos turísticos e
-            características gerais.
-        </p>
-        <div class="integrantes">
-            <a href="geovana.html#municipio">Geovana</a>
-            <a href="heloisa.html#municipio">Heloisa</a>
-            <a href="leticia.html#municipio">Leticia</a>
-        </div>
+        <div class="cards-grid">
+            <article class="card">
+                <div class="card-icon">🌱</div>
+                <h3 id="nascimento">Nascimento</h3>
+                <p>Histórias contadas na perspectiva de um familiar, em primeira pessoa, sobre o dia do nascimento de cada integrante.</p>
+                <div class="integrantes">
+                    <a href="geovana.html#nascimento">Geovana</a>
+                    <a href="heloisa.html#nascimento">Heloisa</a>
+                    <a href="leticia.html#nascimento">Leticia</a>
+                </div>
+            </article>
 
+            <article class="card">
+                <div class="card-icon">📚</div>
+                <h3 id="trajetoria">Trajetória Escolar</h3>
+                <p>Narrativas sobre as escolas, aprendizados, amizades e desafios ao longo da vida escolar.</p>
+                <div class="integrantes">
+                    <a href="geovana.html#trajetoria">Geovana</a>
+                    <a href="heloisa.html#trajetoria">Heloisa</a>
+                    <a href="leticia.html#trajetoria">Leticia</a>
+                </div>
+            </article>
 
-        <h3 id="bairro">Bairro</h3>
-        <p>
-            Características do local, história ou aspectos marcantes do
-            bairro onde reside. Cada integrante descreve o
-            bairro em que mora, sua rotina, o que existe por perto e o
-            que torna esse lugar especial.
-        </p>
-        <div class="integrantes">
-            <a href="geovana.html#bairro">Geovana</a>
-            <a href="heloisa.html#bairro">Heloisa</a>
-            <a href="leticia.html#bairro">Leticia</a>
+            <article class="card">
+                <div class="card-icon">🌍</div>
+                <h3 id="fato-historico">Fato Histórico</h3>
+                <p>Acontecimentos marcantes ocorridos na data de nascimento ou em período próximo.</p>
+                <div class="integrantes">
+                    <a href="geovana.html#fato-historico">Geovana</a>
+                    <a href="heloisa.html#fato-historico">Heloisa</a>
+                    <a href="leticia.html#fato-historico">Leticia</a>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-icon">✨</div>
+                <h3 id="momento-atual">Momento Atual</h3>
+                <p>Reflexões sobre a fase presente, a adaptação à nova escola e as experiências vividas.</p>
+                <div class="integrantes">
+                    <a href="geovana.html#momento-atual">Geovana</a>
+                    <a href="heloisa.html#momento-atual">Heloisa</a>
+                    <a href="leticia.html#momento-atual">Leticia</a>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-icon">🚀</div>
+                <h3 id="perspectivas">Perspectivas Futuras</h3>
+                <p>Sonhos, objetivos, cursos de interesse e expectativas em relação ao futuro.</p>
+                <div class="integrantes">
+                    <a href="geovana.html#perspectivas">Geovana</a>
+                    <a href="heloisa.html#perspectivas">Heloisa</a>
+                    <a href="leticia.html#perspectivas">Leticia</a>
+                </div>
+            </article>
         </div>
     </section>
 
-      <section id="tcts">
-    <h2>TCTs - Temas Contemporâneos Transversais</h2>
-    
-    <h3>Tema sorteado: Multiculturalismo</h3>
+    <!-- ========== ONDE VIVEMOS ========== -->
+    <section id="onde-vivemos" class="secao secao-alt">
+        <header class="secao-header">
+            <span class="secao-tag">Nosso território</span>
+            <h2>Onde Vivemos</h2>
+            <p class="secao-intro">
+                Informações sobre os municípios e bairros onde cada integrante reside, produzidas
+                a partir de pesquisas e vivências pessoais.
+            </p>
+        </header>
 
-        <h4>Vídeo sobre Diversidade Cultural</h4>
-        <div class="video-container">
-            <iframe width="560" height="315" src="https://www.youtube.com/embed/qX1g0VVXkB0?si=FpzhYmx7Cu7t4a_R" title="Vídeo sobre Diversidade Cultural" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <div class="cards-grid cards-grid-2">
+            <article class="card">
+                <div class="card-icon">🏙️</div>
+                <h3 id="municipio">Município</h3>
+                <p>Fatos históricos, geográficos, culturais e curiosidades sobre a cidade de Toledo - PR.</p>
+                <div class="integrantes">
+                    <a href="geovana.html#municipio">Geovana</a>
+                    <a href="heloisa.html#municipio">Heloisa</a>
+                    <a href="leticia.html#municipio">Leticia</a>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-icon">🏡</div>
+                <h3 id="bairro">Bairro</h3>
+                <p>Características, história e aspectos marcantes do bairro onde cada integrante mora.</p>
+                <div class="integrantes">
+                    <a href="geovana.html#bairro">Geovana</a>
+                    <a href="heloisa.html#bairro">Heloisa</a>
+                    <a href="leticia.html#bairro">Leticia</a>
+                </div>
+            </article>
         </div>
-        <p>
-            Vídeo educativo sobre diversidade cultural.
-        </p>
-          
-    <p>
-        O tema sorteado para o Grupo 11 foi o <strong>Multiculturalismo</strong>,
-        com foco no subtema <strong>Diversidade Cultural</strong>. Este tema aborda
-        a importância do respeito às diferenças, da valorização das diversas
-        culturas e da convivência harmoniosa entre os diferentes povos que
-        formam a sociedade.
-    </p>
-    <p>
-        A seguir, apresentamos algumas das ações, projetos e atividades
-        realizadas no município de Toledo - PR que promovem a diversidade
-        cultural e o respeito às tradições locais.
-    </p>
-
-    <h4>Ações no nosso município</h4>
-    
-    <h4>1. FLIT (Festa Literária de Toledo)</h4>
-    <p>
-        A FLIT é um dos maiores eventos culturais de Toledo, realizado
-        anualmente pela Secretaria Municipal da Cultura. Em 2026, a 5ª
-        edição aconteceu entre os dias 1º e 7 de agosto, na Praça Willy
-        Barth e na Biblioteca Pública Municipal, com programação
-        totalmente gratuita.
-    </p>
-    <p>
-        O evento reúne feira do livro, contações de histórias, oficinas,
-        palestras, mesas-redondas, apresentações culturais e encontros
-        com autores. A FLIT também promove os concursos literários
-        <strong>Paulo Leminski</strong> (contos) e <strong>Edy Braun</strong>
-        (crônicas e poesias), que em 2026 receberam mais de 1.200
-        inscrições de autores de todo o Brasil e de outros países.
-    </p>
-    <p>
-        Além disso, o evento abre espaço para a comunidade participar
-        ativamente por meio do <strong>Microfone Aberto</strong> e do
-        <strong>Sarau da FLIT</strong>, onde qualquer pessoa pode se
-        apresentar com poesias, músicas, teatro e outras manifestações
-        artísticas.
-    </p>
-    <p>
-        🔗 <a href="https://www.toledo.pr.gov.br/noticias/cultura/5a-flit-tera-sete-dias-de-programacao-voltada-literatura-em-agosto" target="_blank">Confira a programação completa da 5ª FLIT na Prefeitura de Toledo</a>
-    </p>
-
-    <h4>2. Bon Odori (Festival da Cultura Japonesa)</h4>
-    <p>
-        O Bon Odori é uma celebração da cultura japonesa que já está em
-        sua 5ª edição em Toledo. Em 2026, o evento aconteceu no dia 11
-        de outubro, na sede da Associação Cultural e Esportiva de Toledo
-        (CEATO), com entrada gratuita e 12 horas de programação.
-    </p>
-    <p>
-        A festa celebra a tradição japonesa de homenagem aos antepassados
-        (Obon) por meio de danças circulares, apresentações de
-        <strong>taiko</strong> (tambores japoneses), karaokê, cosplay,
-        oficinas culturais e uma grande variedade de pratos típicos na
-        Vila Gastronômica.
-    </p>
-    <p>
-        O evento contou com a participação de grupos de taiko de outras
-        cidades, como Maringá, Londrina e Cascavel, além do grupo de
-        dança Kotobuki Bon Odori. Em 2025, o Bon Odori foi oficialmente
-        incluído no Calendário Oficial de Eventos do Município de Toledo
-        por meio da Lei nº 3.022.
-    </p>
-    <p>
-        🔗 <a href="https://www.toledonews.com.br/noticia/toledo-sera-palco-no-proximo-dia-11-de-outubro-da-5-edicao-do-bon-odori" target="_blank">Saiba mais sobre a 5ª edição do Bon Odori</a>
-    </p>
-
-    <h4>3. Virada Cultural</h4>
-    <p>
-        A Virada Cultural é um evento anual que celebra a arte e a
-        cultura em Toledo. Em 2025, a 14ª edição aconteceu entre os dias
-        5 e 7 de dezembro, com mais de 40 atrações distribuídas em
-        diferentes palcos no Parque Ecológico Diva Paim Barth, no Horto
-        Municipal e no Teatro Municipal.
-    </p>
-    <p>
-        A programação incluiu apresentações musicais de diversos estilos
-        (rock, gospel, reggae, samba), danças, teatro infantil,
-        intervenções de grafite, batalha de rimas e a
-        <strong>Viradinha Cultural</strong>, voltada especialmente para
-        crianças, com contações de histórias, brincadeiras e sessão de
-        cinema.
-    </p>
-    <p>
-        Um dos destaques da edição foi a valorização de artistas locais,
-        que passaram por chamamento público e triagem técnica, além de
-        atrações nacionais como Pato Fu e Sambô. O evento também contou
-        com o <strong>Festival Emprega</strong>, que integrou cultura e
-        empregabilidade em um único espaço.
-    </p>
-    <p>
-        🔗 <a href="https://www.toledo.pr.gov.br/noticias/cultura/14a-virada-cultural-toledo-abre-chamamento-para-credenciar-artistas-locais" target="_blank">Leia sobre o chamamento de artistas para a Virada Cultural</a>
-    </p>
-
-    <h4>4. Semana do Migrante</h4>
-    <p>
-        A Semana do Migrante é uma ação de acolhimento e valorização da
-        diversidade cultural promovida em Toledo, especialmente por meio
-        da atuação da <strong>Embaixada Solidária</strong>, organização
-        que atua no acolhimento de migrantes, refugiados e apátridas.
-    </p>
-    <p>
-        Em 2026, a Semana do Migrante foi oficialmente incluída no
-        Calendário Oficial de Eventos do Município por meio da
-        <strong>Lei nº 3.080/2026</strong>, sancionada em 30 de março.
-        A lei prevê a realização anual do evento na semana que compreende
-        o dia 15 de junho, com atividades como palestras, exibição de
-        documentários, oficinas de culinária, almoços multiculturais,
-        exposições fotográficas, rodas de conversa e amistosos de futebol.
-    </p>
-    <p>
-        Toledo abriga migrantes e refugiados de 46 países, incluindo
-        Haiti, Senegal, Venezuela, Cuba, Síria, Afeganistão e Ucrânia,
-        o que torna a Semana do Migrante um importante espaço de
-        integração e reconhecimento da contribuição dessas comunidades
-        para a cultura e a economia local.
-    </p>
-    <p>
-        🔗 <a href="https://www.toledo.pr.gov.br/noticias/gabinete/migrantes-e-autistas-sao-contemplados-em-leis-municipais-sancionadas" target="_blank">Confira a notícia sobre a sanção da Lei da Semana do Migrante</a>
-    </p>
-      </section>
-          <h4>Nossa reflexão</h4>
-        <p>
-            Vamos descrever conforme o avanço da disciplina.
-        </p>
     </section>
 
+    <!-- ========== TCTs ========== -->
+    <section id="tcts" class="secao">
+        <header class="secao-header">
+            <span class="secao-tag">Tema transversal</span>
+            <h2>TCTs — Temas Contemporâneos Transversais</h2>
+            <p class="secao-intro">
+                Tema sorteado pelo Grupo 11: <strong>Multiculturalismo</strong>, com foco em
+                <strong>Diversidade Cultural</strong>.
+            </p>
+        </header>
+
+        <div class="video-wrapper">
+            <iframe
+                src="https://www.youtube.com/embed/qX1g0VVXkB0?si=FpzhYmx7Cu7t4a_R"
+                title="Vídeo sobre Diversidade Cultural"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen></iframe>
+        </div>
+        <p class="video-legenda">Vídeo educativo sobre diversidade cultural.</p>
+
+        <div class="acoes-grid">
+            <article class="acao-card">
+                <span class="acao-numero">01</span>
+                <h3>FLIT — Festa Literária de Toledo</h3>
+                <p>
+                    Um dos maiores eventos culturais de Toledo, realizado anualmente pela Secretaria
+                    Municipal da Cultura. A 5ª edição aconteceu entre 1º e 7 de agosto de 2026, na
+                    Praça Willy Barth e na Biblioteca Pública Municipal, com programação gratuita.
+                </p>
+                <p>
+                    Reúne feira do livro, contações de histórias, oficinas, palestras e concursos
+                    literários como <strong>Paulo Leminski</strong> (contos) e <strong>Edy Braun</strong>
+                    (crônicas e poesias), além do <strong>Microfone Aberto</strong> e do <strong>Sarau da FLIT</strong>.
+                </p>
+                <a class="link-externo" href="https://www.toledo.pr.gov.br/noticias/cultura/5a-flit-tera-sete-dias-de-programacao-voltada-literatura-em-agosto" target="_blank" rel="noopener">
+                    Confira a programação completa ↗
+                </a>
+            </article>
+
+            <article class="acao-card">
+                <span class="acao-numero">02</span>
+                <h3>Bon Odori — Festival da Cultura Japonesa</h3>
+                <p>
+                    Celebração da cultura japonesa em sua 5ª edição, realizada em 11 de outubro de 2026
+                    na sede da CEATO, com entrada gratuita e 12 horas de programação.
+                </p>
+                <p>
+                    Celebra a tradição do <strong>Obon</strong> com danças circulares, apresentações de
+                    <strong>taiko</strong>, karaokê, cosplay, oficinas culturais e gastronomia típica.
+                    Oficialmente incluído no Calendário de Eventos de Toledo pela Lei nº 3.022.
+                </p>
+                <a class="link-externo" href="https://www.toledonews.com.br/noticia/toledo-sera-palco-no-proximo-dia-11-de-outubro-da-5-edicao-do-bon-odori" target="_blank" rel="noopener">
+                    Saiba mais sobre o Bon Odori ↗
+                </a>
+            </article>
+
+            <article class="acao-card">
+                <span class="acao-numero">03</span>
+                <h3>Virada Cultural</h3>
+                <p>
+                    Evento anual que celebra a arte e a cultura em Toledo. A 14ª edição (2025) contou
+                    com mais de 40 atrações no Parque Ecológico Diva Paim Barth, no Horto Municipal e
+                    no Teatro Municipal.
+                </p>
+                <p>
+                    Programação com rock, gospel, reggae, samba, teatro infantil, grafite, batalha de
+                    rimas e a <strong>Viradinha Cultural</strong> para crianças. Destaque para artistas
+                    locais e atrações nacionais como Pato Fu e Sambô.
+                </p>
+                <a class="link-externo" href="https://www.toledo.pr.gov.br/noticias/cultura/14a-virada-cultural-toledo-abre-chamamento-para-credenciar-artistas-locais" target="_blank" rel="noopener">
+                    Leia sobre o chamamento de artistas ↗
+                </a>
+            </article>
+
+            <article class="acao-card">
+                <span class="acao-numero">04</span>
+                <h3>Semana do Migrante</h3>
+                <p>
+                    Ação de acolhimento e valorização da diversidade cultural promovida em Toledo,
+                    especialmente pela <strong>Embaixada Solidária</strong>, que acolhe migrantes,
+                    refugiados e apátridas.
+                </p>
+                <p>
+                    Incluída no Calendário Oficial pela <strong>Lei nº 3.080/2026</strong>. Toledo abriga
+                    migrantes e refugiados de 46 países, incluindo Haiti, Senegal, Venezuela, Cuba,
+                    Síria, Afeganistão e Ucrânia.
+                </p>
+                <a class="link-externo" href="https://www.toledo.pr.gov.br/noticias/gabinete/migrantes-e-autistas-sao-contemplados-em-leis-municipais-sancionadas" target="_blank" rel="noopener">
+                    Confira a notícia sobre a lei ↗
+                </a>
+            </article>
+        </div>
+
+        <div class="reflexao">
+            <h3>Nossa reflexão</h3>
+            <p>Vamos descrever conforme o avanço da disciplina.</p>
+        </div>
+    </section>
 </main>
 
-    <footer>
-    <p><strong>Grupo 11</strong> - Desenvolvido por Heloisa Farias, Leticia Reis e Geovana Black</p>
-    <p>Projeto Integrador - PI 2026-B | HTML e CSS</p>
-    <p>Toledo - PR | 2026</p>
+<footer class="site-footer">
+    <div class="footer-grid">
+        <div>
+            <h4>Diverse MAIS</h4>
+            <p>Projeto Integrador — Grupo 11</p>
+        </div>
+        <div>
+            <h4>Integrantes</h4>
+            <p>Heloisa Farias · Leticia Reis · Geovana Black</p>
+        </div>
+        <div>
+            <h4>Informações</h4>
+            <p>PI 2026-B · HTML e CSS</p>
+            <p>Toledo — PR · 2026</p>
+        </div>
+    </div>
+    <p class="footer-copy">© 2026 Grupo 11. Todos os direitos reservados.</p>
 </footer>
-
 </body>
 </html>
