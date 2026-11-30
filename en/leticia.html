@@ -1,127 +1,209 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Leticia - Diverse MAIS</title>
+    <meta name="description" content="Leticia's life story — Group 11, Diverse MAIS Integrative Project.">
+    <title>Leticia | Diverse MAIS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../assets/css/estilo.css">
     <script src="../assets/js/script.js" defer></script>
 </head>
+
 <body>
-<header>
-    <nav class="menu">
-        <div class="logo"><h1>Diverse MAIS</h1></div>
+
+<header class="site-header">
+    <nav class="menu" aria-label="Main menu">
+        <a href="index.html" class="logo">
+            <span class="logo-mark">✦</span>
+            <h1>Diverse <span>MAIS</span></h1>
+        </a>
+
+        <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+
         <ul class="menu-links">
             <li><a href="index.html">Home</a></li>
             <li><a href="index.html#sobre-nos">About Us</a></li>
             <li><a href="index.html#onde-vivemos">Where We Live</a></li>
             <li><a href="index.html#tcts">TCTs</a></li>
+            <li><a href="cronica.html">Chronicle</a></li>
         </ul>
-        <div style="display: flex; gap: 10px; align-items: center;">
-            <button onclick="toggleTema()" style="padding: 5px 10px; cursor: pointer; border-radius: 5px; border: none; font-weight: bold;">🌙 Dark Mode</button>
-            <a href="../leticia.html" style="color: white; font-weight: bold; text-decoration: none;">PT</a> | 
-            <span style="color: white; font-weight: bold;">EN</span>
+
+        <div class="menu-actions">
+            <button class="btn-tema" onclick="toggleTema()" aria-label="Toggle theme">
+                🌙 <span>Night</span>
+            </button>
+            <div class="lang-switch" role="group" aria-label="Select language">
+                <a href="../leticia.html">PT</a>
+                <span class="active">EN</span>
+            </div>
         </div>
     </nav>
 </header>
+
 <main>
-    <section class="inicio">
-        <h2>Leticia</h2>
-        
-        <h3 id="nascimento">Family Perspective — Birth</h3>
-        <p>
-            I remember the day Leticia was born with great affection.
-            I was nervous and anxious to meet my daughter.
-            When I finally heard her first cry and could hold her
-            in my arms, I was very emotional.
-        </p>
-        <p>
-            It was an unforgettable moment for me. Since that day,
-            my life changed, and Leticia became a very
-            important part of it. It was one of the happiest days of my life.
-        </p>
 
-        <h3 id="trajetoria">School Trajectory</h3>
-        <p>
-            My school trajectory began at Demeneck Belotto Municipal School,
-            where I had my first years of study and experienced many important moments.
+    <!-- ========== PAGE HEADER ========== -->
+    <section class="pagina-integrante-header">
+        <div class="integrante-badge">Group 11 · Member</div>
+        <h1 class="integrante-nome">Leticia</h1>
+        <p class="integrante-subtitulo">
+            Stories, memories, and perspectives — told from personal experiences.
         </p>
-        <p>
-            Later, I went to a state school, where I continued my
-            studies until the 9th grade. It was a phase of great learning,
-            new friendships, and experiences that were part of my life.
-        </p>
-        <p>
-            Currently, I study at IFPR, where I started a new stage of my
-            school life. I am meeting new people, learning different things,
-            and preparing for my future.
-        </p>
-
-        <h3 id="fato-historico">Historical Fact</h3>
-        <p>
-            On the day I was born, I had a lot of difficulty breathing
-            and almost died. It was a very delicate moment, but
-            fortunately, they managed to take care of me and I got better.
-            Today, this story is part of my life and shows how
-            my birth was a very remarkable moment.
-        </p>
-
-        <h3 id="momento-atual">Current Moment</h3>
-        <p>
-            At first, I had a little difficulty adapting to the
-            new school and routine. Over time, I got used to it,
-            meeting new people, and adapting better. Today, I am
-            calmer and managing to enjoy this new phase of my school trajectory.
-        </p>
-
-        <h3 id="perspectivas">Future Perspectives</h3>
-        <p>
-            For my future, I plan to continue studying and go to college.
-            I am still in doubt between Psychology and
-            Veterinary Medicine, as they are areas that interest me a lot.
-            I hope to choose one of them and follow a profession that I like.
-        </p>
-
-        <h3 id="municipio">City</h3>
-        <p>
-            I live in Toledo, Paraná. The city is known as the "Agribusiness
-            Capital" of the state, with emphasis on pig farming and
-            food production. One of the city's symbols is the National
-            Roasted Pork Festival, which has been happening for over 30 years and
-            is internationally recognized.
-        </p>
-        <p>
-            In addition to gastronomy, Toledo has a diverse culture,
-            marked by the influence of Italian and German immigrants who
-            colonized the region. The city has parks, green areas,
-            and cultural spaces, such as the Municipal Theater and the Municipal Lake.
-        </p>
-
-        <h3 id="bairro">Neighborhood</h3>
-        <p>
-            I live in the Coopagro neighborhood, in Toledo. The neighborhood emerged in the
-            1980s and went through a long formation process until
-            becoming one of the most populous regions of the city.
-        </p>
-        <p>
-            Today, Coopagro is known for bringing together several companies,
-            educational institutions, and shops, which moves the local economy.
-            Even with this growth, the neighborhood maintains a residential profile,
-            with quiet streets and a community that values tranquility.
-        </p>
-        <p>
-            Coopagro is part of my routine and my history, being
-            the place where I grew up and live different stages of my life.
-        </p>
-
-        <div class="integrantes">
-            <a href="index.html">← Back to home</a>
-        </div>
+        <nav class="indice-integrante" aria-label="Go to section">
+            <a href="#nascimento">Birth</a>
+            <a href="#trajetoria">School Journey</a>
+            <a href="#fato-historico">Historical Fact</a>
+            <a href="#momento-atual">Current Moment</a>
+            <a href="#perspectivas">Perspectives</a>
+            <a href="#municipio">City</a>
+            <a href="#bairro">Neighborhood</a>
+        </nav>
     </section>
+
+    <!-- ========== CONTENT ========== -->
+    <section class="pagina-integrante-conteudo">
+
+        <article class="bloco-historia" id="nascimento">
+            <span class="bloco-icone">🌱</span>
+            <h2>Family Perspective — Birth</h2>
+            <p>
+                I remember the day Leticia was born with great affection.
+                I was nervous and anxious to meet my daughter.
+                When I finally heard her first cry and could hold her
+                in my arms, I was very emotional.
+            </p>
+            <p>
+                It was an unforgettable moment for me. Since that day,
+                my life changed, and Leticia became a very
+                important part of it. It was one of the happiest days of my life.
+            </p>
+        </article>
+
+        <article class="bloco-historia" id="trajetoria">
+            <span class="bloco-icone">📚</span>
+            <h2>School Journey</h2>
+            <p>
+                My school journey began at
+                <strong>Demeneck Belotto Municipal School</strong>, where I had
+                my first years of study and experienced many important moments.
+            </p>
+            <p>
+                Later, I went to a state school, where I continued my
+                studies until the 9th grade. It was a phase of great learning,
+                new friendships, and experiences that were part of my life.
+            </p>
+            <p>
+                Currently, I study at <strong>IFPR</strong>, where I started a new
+                stage of my school life. I am meeting new people, learning
+                different things, and preparing for my future.
+            </p>
+        </article>
+
+        <article class="bloco-historia" id="fato-historico">
+            <span class="bloco-icone">🌍</span>
+            <h2>Historical Fact</h2>
+            <p>
+                On the day I was born, I had a lot of difficulty breathing
+                and almost died. It was a very delicate moment, but
+                fortunately, they managed to take care of me and I got better.
+                Today, this story is part of my life and shows how
+                my birth was a very remarkable moment.
+            </p>
+        </article>
+
+        <article class="bloco-historia" id="momento-atual">
+            <span class="bloco-icone">✨</span>
+            <h2>Current Moment</h2>
+            <p>
+                At first, I had a little difficulty adapting to the
+                new school and routine. Over time, I got used to it,
+                meeting new people, and adapting better. Today, I am
+                calmer and managing to enjoy this new phase of my school journey.
+            </p>
+        </article>
+
+        <article class="bloco-historia" id="perspectivas">
+            <span class="bloco-icone">🚀</span>
+            <h2>Future Perspectives</h2>
+            <p>
+                For my future, I plan to continue studying and go to college.
+                I am still in doubt between <strong>Psychology</strong> and
+                <strong>Veterinary Medicine</strong>, as they are areas that
+                interest me a lot. I hope to choose one of them and follow a
+                profession that I like.
+            </p>
+        </article>
+
+        <article class="bloco-historia" id="municipio">
+            <span class="bloco-icone">🏙️</span>
+            <h2>City</h2>
+            <p>
+                I live in <strong>Toledo</strong>, Paraná. The city is known as
+                the <em>"Agribusiness Capital"</em> of the state, with emphasis on
+                pig farming and food production. One of the city's symbols is the
+                <strong>National Roasted Pork Festival</strong>, which has been
+                happening for over 30 years and is internationally recognized.
+            </p>
+            <p>
+                In addition to gastronomy, Toledo has a diverse culture,
+                marked by the influence of Italian and German immigrants who
+                colonized the region. The city has parks, green areas,
+                and cultural spaces, such as the <strong>Municipal Theater</strong>
+                and the <strong>Municipal Lake</strong>.
+            </p>
+        </article>
+
+        <article class="bloco-historia" id="bairro">
+            <span class="bloco-icone">🏡</span>
+            <h2>Neighborhood</h2>
+            <p>
+                I live in the <strong>Coopagro</strong> neighborhood, in Toledo.
+                The neighborhood emerged in the 1980s and went through a long
+                formation process until becoming one of the most populous regions
+                of the city.
+            </p>
+            <p>
+                Today, Coopagro is known for bringing together several companies,
+                educational institutions, and shops, which moves the local economy.
+                Even with this growth, the neighborhood maintains a residential
+                profile, with quiet streets and a community that values tranquility.
+            </p>
+            <p>
+                Coopagro is part of my routine and my history, being
+                the place where I grew up and live different stages of my life.
+            </p>
+        </article>
+
+        <div class="voltar-inicio">
+            <a href="index.html" class="btn-cta">← Back to home</a>
+        </div>
+
+    </section>
+
 </main>
-<footer>
-    <p><strong>Group 11</strong> - Developed by Heloisa Farias, Leticia Reis, and Geovana Black</p>
-    <p>Integrative Project - PI 2026-B | HTML and CSS</p>
+
+<footer class="site-footer">
+    <div class="footer-grid">
+        <div>
+            <h4>Diverse MAIS</h4>
+            <p>Integrative Project — Group 11</p>
+        </div>
+        <div>
+            <h4>Members</h4>
+            <p>Heloisa Farias · Leticia Reis · Geovana Black</p>
+        </div>
+        <div>
+            <h4>Information</h4>
+            <p>PI 2026-B · HTML and CSS</p>
+            <p>Toledo — PR · 2026</p>
+        </div>
+    </div>
+    <p class="footer-copy">© 2026 Group 11. All rights reserved.</p>
 </footer>
+
 </body>
 </html>
