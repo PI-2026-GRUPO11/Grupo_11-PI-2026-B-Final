@@ -1,20 +1,29 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Chronicle - Group 11</title>
+    <meta name="description" content="Chronicle 'Worlds That Pass Us By' — Group 11, Diverse MAIS Integrative Project.">
+    <title>Chronicle | Diverse MAIS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Playfair+Display:ital,wght@0,700;1,400&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../assets/css/estilo.css">
     <script src="../assets/js/script.js" defer></script>
 </head>
 
 <body>
 
-<header>
-    <nav class="menu">
-        <div class="logo">
-            <h1>Group 11</h1>
-        </div>
+<header class="site-header">
+    <nav class="menu" aria-label="Main menu">
+        <a href="index.html" class="logo">
+            <span class="logo-mark">✦</span>
+            <h1>Diverse <span>MAIS</span></h1>
+        </a>
+
+        <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+
         <ul class="menu-links">
             <li><a href="index.html">Home</a></li>
             <li><a href="index.html#sobre-nos">About Us</a></li>
@@ -22,43 +31,112 @@
             <li><a href="index.html#tcts">TCTs</a></li>
             <li><a href="cronica.html">Chronicle</a></li>
         </ul>
-        <div style="display: flex; gap: 10px; align-items: center;">
-            <button onclick="toggleTema()" style="padding: 5px 10px; cursor: pointer; border-radius: 5px; border: none; font-weight: bold;">🌙 Night</button>
-            <a href="../cronica.html" style="color: white; font-weight: bold; text-decoration: underline;">PT</a> |
-            <span style="color: white; font-weight: bold;">EN</span>
+
+        <div class="menu-actions">
+            <button class="btn-tema" onclick="toggleTema()" aria-label="Toggle theme">
+                🌙 <span>Night</span>
+            </button>
+            <div class="lang-switch" role="group" aria-label="Select language">
+                <a href="../cronica.html">PT</a>
+                <span class="active">EN</span>
+            </div>
         </div>
     </nav>
 </header>
 
 <main>
-    <section class="inicio">
-        <h2>Chronicle</h2>
-        <h3>Worlds that pass us by</h3>
 
-        <p>Every day, I cross paths with hundreds of people. On the bus, in the school hallways, in lines and on the streets. We share spaces, small experiences that go unnoticed, and then we go our separate ways, almost always without giving it much thought.</p>
-
-        <p>Without thinking that each of these people carries an entire story within themselves. There are stories we will never hear, memories we will never know and traditions we may never fully understand. There is a word for this perception: <strong>sonder</strong>.</p>
-
-        <p>The term describes the realization that every person has a life as complex as our own, full of experiences we do not know about.</p>
-
-        <p>Every person carries traits. On their face, in their hair, on their skin, in the way they speak, walk, eat. They carry an entire ancestry: grandparents, great-grandparents, peoples, languages and religions.</p>
-
-        <p>This is what makes society so rich, so complex and so beautiful. Every face that passes by us bears marks of some place in the world, of some people. Every accent, every seasoning, every way of praying or celebrating is a heritage that remains alive, often without us noticing.</p>
-
-        <p>Brazil is a living example of this. Here, Indigenous, African, European, Asian and Arab cultures met, transformed each other and continue to leave their marks on one another. There is no single Brazilian face. There is an infinite variety of them. There is not just one culture, but many, coexisting and transforming over time.</p>
-
-        <p><em>Sonder</em> is realizing all of this. It is recognizing that every person carries their own stories, achievements, defeats and experiences — as different from ours as they are equally important.</p>
-
-        <div class="integrantes">
-            <a href="index.html">← Back to home</a>
-        </div>
+    <!-- ========== CHRONICLE HEADER ========== -->
+    <section class="pagina-integrante-header">
+        <div class="integrante-badge">Chronicle · Group 11</div>
+        <h1 class="integrante-nome">Worlds That Pass Us By</h1>
+        <p class="integrante-subtitulo">
+            A reflection on diversity, identity, and the stories hidden in every face that crosses our path.
+        </p>
     </section>
+
+    <!-- ========== CHRONICLE TEXT ========== -->
+    <article class="pagina-cronica">
+
+        <p class="capitular">
+            Every day, I cross paths with hundreds of people. On the bus, in the
+            school hallways, in lines and on the streets. We share spaces, small
+            experiences that go unnoticed, and then we go our separate ways,
+            almost always without giving it much thought.
+        </p>
+
+        <p>
+            Without thinking that each of these people carries an entire story
+            within themselves. There are stories we will never hear, memories we
+            will never know and traditions we may never fully understand. There
+            is a word for this perception: <strong>sonder</strong>.
+        </p>
+
+        <blockquote class="citacao-cronica">
+            <p>
+                The term describes the realization that every person has a life
+                as complex as our own, full of experiences we do not know about.
+            </p>
+        </blockquote>
+
+        <p>
+            Every person carries traits. On their face, in their hair, on their
+            skin, in the way they speak, walk, eat. They carry an entire ancestry:
+            grandparents, great-grandparents, peoples, languages and religions.
+        </p>
+
+        <p>
+            This is what makes society so rich, so complex and so beautiful.
+            Every face that passes by us bears marks of some place in the world,
+            of some people. Every accent, every seasoning, every way of praying
+            or celebrating is a heritage that remains alive, often without us
+            noticing.
+        </p>
+
+        <p>
+            Brazil is a living example of this. Here, Indigenous, African,
+            European, Asian and Arab cultures met, transformed each other and
+            continue to leave their marks on one another. There is no single
+            Brazilian face. There is an infinite variety of them. There is not
+            just one culture, but many, coexisting and transforming over time.
+        </p>
+
+        <p>
+            <em>Sonder</em> is realizing all of this. It is recognizing that
+            every person carries their own stories, achievements, defeats and
+            experiences — as different from ours as they are equally important.
+        </p>
+
+        <div class="assinatura-cronica">
+            <span class="linha-decorativa"></span>
+            <span>Group 11</span>
+        </div>
+
+        <div class="voltar-inicio">
+            <a href="index.html" class="btn-cta">← Back to home</a>
+        </div>
+
+    </article>
+
 </main>
 
-<footer>
-    <p><strong>Group 11</strong> - Developed by Heloisa Farias, Leticia Reis and Geovana Black</p>
-    <p>Integrative Project - PI 2026-B | HTML and CSS</p>
-    <p>Toledo - PR | 2026</p>
+<footer class="site-footer">
+    <div class="footer-grid">
+        <div>
+            <h4>Diverse MAIS</h4>
+            <p>Integrative Project — Group 11</p>
+        </div>
+        <div>
+            <h4>Members</h4>
+            <p>Heloisa Farias · Leticia Reis · Geovana Black</p>
+        </div>
+        <div>
+            <h4>Information</h4>
+            <p>PI 2026-B · HTML and CSS</p>
+            <p>Toledo — PR · 2026</p>
+        </div>
+    </div>
+    <p class="footer-copy">© 2026 Group 11. All rights reserved.</p>
 </footer>
 
 </body>
