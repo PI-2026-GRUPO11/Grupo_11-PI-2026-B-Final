@@ -1,163 +1,226 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Heloisa - Diverse MAIS</title>
+    <meta name="description" content="História de vida de Heloisa — Grupo 11, Projeto Integrador Diverse MAIS.">
+    <title>Heloisa | Diverse MAIS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/estilo.css">
     <script src="assets/js/script.js" defer></script>
 </head>
 
 <body>
 
-<header>
-    <nav class="menu">
-        <div class="logo">
-            <h1>Diverse MAIS</h1>
-        </div>
+<header class="site-header">
+    <nav class="menu" aria-label="Menu principal">
+        <a href="index.html" class="logo">
+            <span class="logo-mark">✦</span>
+            <h1>Diverse <span>MAIS</span></h1>
+        </a>
+
+        <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+
         <ul class="menu-links">
             <li><a href="index.html">Início</a></li>
             <li><a href="index.html#sobre-nos">Sobre Nós</a></li>
             <li><a href="index.html#onde-vivemos">Onde Vivemos</a></li>
             <li><a href="index.html#tcts">TCTs</a></li>
+            <li><a href="cronica.html">Crônica</a></li>
         </ul>
-        <div style="display: flex; gap: 10px; align-items: center;">
-            <button onclick="toggleTema()" style="padding: 5px 10px; cursor: pointer; border-radius: 5px; border: none; font-weight: bold;">🌙 Noturno</button>
-            <span style="color: white; font-weight: bold;">PT</span> | 
-            <a href="en/heloisa.html" style="color: white; font-weight: bold; text-decoration: underline;">EN</a>
+
+        <div class="menu-actions">
+            <button class="btn-tema" onclick="toggleTema()" aria-label="Alternar tema">
+                🌙 <span>Noturno</span>
+            </button>
+            <div class="lang-switch" role="group" aria-label="Selecionar idioma">
+                <span class="active">PT</span>
+                <a href="en/heloisa.html">EN</a>
+            </div>
         </div>
     </nav>
-</header>      
+</header>
 
 <main>
 
-    <section class="inicio">
-
-        <h2>Heloisa</h2>
-
-        <h3 id="nascimento">Perspectiva de um familiar — Nascimento</h3>
-
-        <p>
-            O nascimento da Heloisa foi um momento muito especial e
-            aguardado pela família. Foi um dia cheio de emoções e
-            expectativas, que marcou o começo de uma nova fase para
-            todos ao seu redor.
+    <!-- ========== CABEÇALHO DA PÁGINA ========== -->
+    <section class="pagina-integrante-header">
+        <div class="integrante-badge">Grupo 11 · Integrante</div>
+        <h1 class="integrante-nome">Heloisa</h1>
+        <p class="integrante-subtitulo">
+            Histórias, memórias e perspectivas — contadas a partir de vivências pessoais.
         </p>
+        <nav class="indice-integrante" aria-label="Ir para seção">
+            <a href="#nascimento">Nascimento</a>
+            <a href="#trajetoria">Trajetória</a>
+            <a href="#fato-historico">Fato Histórico</a>
+            <a href="#momento-atual">Momento Atual</a>
+            <a href="#perspectivas">Perspectivas</a>
+            <a href="#municipio">Município</a>
+            <a href="#bairro">Bairro</a>
+        </nav>
+    </section>
 
-        <p>
-            Desde então, acompanhei seu crescimento e pude ver de perto
-            cada etapa da sua vida. É muito gratificante lembrar de
-            todos esses momentos e perceber o quanto ela cresceu e
-            mudou ao longo dos anos.
-        </p>
+    <!-- ========== CONTEÚDO ========== -->
+    <section class="pagina-integrante-conteudo">
 
-        <h3 id="trajetoria">Trajetória escolar</h3>
+        <article class="bloco-historia" id="nascimento">
+            <span class="bloco-icone">🌱</span>
+            <h2>Perspectiva de um Familiar — Nascimento</h2>
+            <p>
+                O nascimento da Heloisa foi um momento muito especial e
+                aguardado pela família. Foi um dia cheio de emoções e
+                expectativas, que marcou o começo de uma nova fase para
+                todos ao seu redor.
+            </p>
+            <p>
+                Desde então, acompanhei seu crescimento e pude ver de perto
+                cada etapa da sua vida. É muito gratificante lembrar de
+                todos esses momentos e perceber o quanto ela cresceu e
+                mudou ao longo dos anos.
+            </p>
+        </article>
 
-        <p>
-            Minha trajetória escolar começou no Ensino Fundamental I,
-            na Escola Municipal Henrique Brod. Foi onde vivi meus
-            primeiros anos de escola e comecei a construir minha
-            experiência com os estudos.
-        </p>
+        <article class="bloco-historia" id="trajetoria">
+            <span class="bloco-icone">📚</span>
+            <h2>Trajetória Escolar</h2>
+            <p>
+                Minha trajetória escolar começou no Ensino Fundamental I,
+                na <strong>Escola Municipal Henrique Brod</strong>. Foi onde vivi
+                meus primeiros anos de escola e comecei a construir minha
+                experiência com os estudos.
+            </p>
+            <p>
+                No Ensino Fundamental II, passei a estudar no
+                <strong>Colégio Cívico-Militar Antônio José Reis</strong>. Essa
+                foi uma nova etapa da minha vida escolar, com novos
+                aprendizados, experiências e pessoas.
+            </p>
+            <p>
+                Atualmente, estudo no <strong>IFPR de Toledo</strong>, onde estou
+                vivendo uma nova fase da minha trajetória escolar e conhecendo
+                diferentes pessoas e conhecimentos.
+            </p>
+        </article>
 
-        <p>
-            No Ensino Fundamental II, passei a estudar no Colégio
-            Cívico-Militar Antônio José Reis. Essa foi uma nova etapa
-            da minha vida escolar, com novos aprendizados, experiências
-            e pessoas.
-        </p>
+        <article class="bloco-historia" id="fato-historico">
+            <span class="bloco-icone">🌍</span>
+            <h2>Fato Histórico</h2>
+            <p>
+                Mas a gente percebe que está vivendo a história na prática
+                quando o mundo muda rápido demais bem na nossa frente.
+                A minha geração cresceu vendo grandes viradas acontecerem
+                em tempo real — de crises globais que pararam tudo até
+                revoluções na tecnologia que mudaram o jeito como a gente
+                vive e estuda.
+            </p>
+        </article>
 
-        <p>
-            Atualmente, estudo no IFPR de Toledo, onde estou vivendo
-            uma nova fase da minha trajetória escolar e conhecendo
-            diferentes pessoas e conhecimentos.
-        </p>
+        <article class="bloco-historia" id="momento-atual">
+            <span class="bloco-icone">✨</span>
+            <h2>Momento Atual</h2>
+            <p>
+                Atualmente, considero que estou vivendo uma fase boa da
+                minha vida. Tenho amizades importantes e pessoas com quem
+                posso compartilhar momentos e experiências.
+            </p>
+            <p>
+                Também estou me adaptando bem à minha rotina no IFPR e
+                aproveitando as oportunidades de aprender coisas novas.
+            </p>
+        </article>
 
-        <h3 id="fato-historico">Fato histórico</h3>
+        <article class="bloco-historia" id="perspectivas">
+            <span class="bloco-icone">🚀</span>
+            <h2>Perspectivas Futuras</h2>
+            <p>
+                Para o futuro, gostaria de continuar meus estudos e fazer
+                uma faculdade. Tenho interesse principalmente pela área de
+                <strong>Exatas</strong> e penso em seguir alguma área de
+                <strong>Engenharia</strong>.
+            </p>
+            <p>
+                Além dos estudos e da carreira, também tenho interesse em
+                <strong>Cinema</strong> e <strong>Filosofia</strong>, que gostaria
+                de explorar como hobbies e formas de conhecer novas áreas e
+                desenvolver minha criatividade.
+            </p>
+        </article>
 
-        <p>
-      Mas a gente percebe que está vivendo a história na prática quando o mundo muda rápido demais bem na nossa frente. A minha geração cresceu vendo grandes viradas acontecerem em tempo real — de crises globais que pararam tudo até revoluções na tecnologia que mudaram o jeito como a gente vive e estuda
-        </p>
+        <article class="bloco-historia" id="municipio">
+            <span class="bloco-icone">🏙️</span>
+            <h2>Município</h2>
+            <p>
+                Nasci em <strong>Toledo</strong>, no Paraná, município onde também
+                moro atualmente. A cidade está localizada no oeste do estado e
+                teve sua origem ligada à colonização da região na década de
+                1940, quando famílias de descendentes italianos e alemães
+                chegaram ao local.
+            </p>
+            <p>
+                Graças à fertilidade do solo conhecido como <em>"terra roxa"</em>,
+                Toledo se desenvolveu rapidamente e hoje é reconhecida como um
+                dos principais polos agroindustriais do Paraná. Além disso, a
+                cidade conta com parques, áreas verdes e espaços de lazer, como
+                o <strong>Lago Municipal</strong>.
+            </p>
+            <p>
+                Toledo é uma cidade que faz parte da minha história e onde
+                venho vivendo diferentes etapas da minha vida.
+            </p>
+        </article>
 
-        <h3 id="momento-atual">Momento atual</h3>
+        <article class="bloco-historia" id="bairro">
+            <span class="bloco-icone">🏡</span>
+            <h2>Bairro</h2>
+            <p>
+                Moro no bairro <strong>Jardim Panorama</strong>, em Toledo. Sua
+                história começou na década de 1980, quando as primeiras famílias
+                se instalaram na região. Naquela época, o bairro ainda não tinha
+                infraestrutura completa, mas foi crescendo aos poucos, atraindo
+                novos moradores.
+            </p>
+            <p>
+                Um dos marcos do Jardim Panorama é a
+                <strong>Paróquia Sagrada Família</strong>, fundada em 1983, que se
+                tornou um importante ponto de encontro e de organização da
+                comunidade. Com o tempo, o bairro recebeu melhorias importantes,
+                como o recapeamento de diversas ruas.
+            </p>
+            <p>
+                É um bairro tranquilo e residencial, onde gosto de viver e que
+                faz parte do meu dia a dia.
+            </p>
+        </article>
 
-        <p>
-            Atualmente, considero que estou vivendo uma fase boa da
-            minha vida. Tenho amizades importantes e pessoas com quem
-            posso compartilhar momentos e experiências.
-        </p>
-
-        <p>
-            Também estou me adaptando bem à minha rotina no IFPR e
-            aproveitando as oportunidades de aprender coisas novas.
-        </p>
-
-        <h3 id="perspectivas">Perspectivas futuras</h3>
-
-        <p>
-            Para o futuro, gostaria de continuar meus estudos e fazer
-            uma faculdade. Tenho interesse principalmente pela área de
-            Exatas e penso em seguir alguma área de Engenharia.
-        </p>
-
-        <p>
-            Além dos estudos e da carreira, também tenho interesse em
-            Cinema e Filosofia, que gostaria de explorar como hobbies
-            e formas de conhecer novas áreas e desenvolver minha
-            criatividade.
-        </p>
-
-        <h3 id="municipio">Município</h3>
-
-        <p>
-            Nasci em Toledo, no Paraná, município onde também moro
-            atualmente. A cidade está localizada no oeste do estado e teve sua origem ligada à
-            colonização da região na década de 1940, quando famílias de
-            descendentes italianos e alemães chegaram ao local.
-        </p>
-
-        <p>
-            Graças à fertilidade do solo conhecido como "terra roxa", Toledo
-            se desenvolveu rapidamente e hoje é reconhecida como um dos
-            principais polos agroindustriais do Paraná. Além disso, a cidade
-            conta com parques, áreas verdes e espaços de lazer, como o Lago
-            Municipal.
-        </p>
-        <p>
-            Toledo é uma cidade que faz parte da minha história e onde
-            venho vivendo diferentes etapas da minha vida.
-        </p>
-
-        <h3 id="bairro">Bairro</h3>
-
-        <p>
-            Moro no bairro Jardim Panorama, em Toledo. Sua história começou na década de 1980, quando as primeiras
-            famílias se instalaram na região. Naquela época, o bairro ainda
-            não tinha infraestrutura completa, mas foi crescendo aos poucos,
-            atraindo novos moradores.
-        </p>
-       
-        <p>
-            Um dos marcos do Jardim Panorama é a Paróquia Sagrada Família,
-            fundada em 1983, que se tornou um importante ponto de encontro
-            e de organização da comunidade. Com o tempo, o bairro recebeu
-            melhorias importantes, como o recapeamento de diversas ruas.
-        </p>
-        <p>
-            É um bairro tranquilo e residencial, onde gosto de viver e que faz
-            parte do meu dia a dia.
-        </p>
-
-        <div class="integrantes">
-            <a href="index.html">← Voltar para o início</a>
+        <div class="voltar-inicio">
+            <a href="index.html" class="btn-cta">← Voltar para o início</a>
         </div>
 
     </section>
 
 </main>
 
-<footer>
-    <p>Grupo 11 - Projeto Integrador 2026-B | Heloisa</p>
+<footer class="site-footer">
+    <div class="footer-grid">
+        <div>
+            <h4>Diverse MAIS</h4>
+            <p>Projeto Integrador — Grupo 11</p>
+        </div>
+        <div>
+            <h4>Integrantes</h4>
+            <p>Heloisa Farias · Leticia Reis · Geovana Black</p>
+        </div>
+        <div>
+            <h4>Informações</h4>
+            <p>PI 2026-B · HTML e CSS</p>
+            <p>Toledo — PR · 2026</p>
+        </div>
+    </div>
+    <p class="footer-copy">© 2026 Grupo 11. Todos os direitos reservados.</p>
 </footer>
 
 </body>
