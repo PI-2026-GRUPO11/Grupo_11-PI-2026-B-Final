@@ -4,132 +4,198 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Geovana - Diverse MAIS</title>
+    <meta name="description" content="História de vida de Geovana — Grupo 11, Projeto Integrador Diverse MAIS.">
+    <title>Geovana | Diverse MAIS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/estilo.css">
     <script src="assets/js/script.js" defer></script>
 </head>
 
 <body>
 
-<header>
-    <nav class="menu">
-        <div class="logo">
-            <h1>Diverse MAIS</h1>
-        </div>
+<header class="site-header">
+    <nav class="menu" aria-label="Menu principal">
+        <a href="index.html" class="logo">
+            <span class="logo-mark">✦</span>
+            <h1>Diverse <span>MAIS</span></h1>
+        </a>
+
+        <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+
         <ul class="menu-links">
             <li><a href="index.html">Início</a></li>
             <li><a href="index.html#sobre-nos">Sobre Nós</a></li>
             <li><a href="index.html#onde-vivemos">Onde Vivemos</a></li>
             <li><a href="index.html#tcts">TCTs</a></li>
+            <li><a href="cronica.html">Crônica</a></li>
         </ul>
-        <div style="display: flex; gap: 10px; align-items: center;">
-            <button onclick="toggleTema()" style="padding: 5px 10px; cursor: pointer; border-radius: 5px; border: none; font-weight: bold;">🌙 Noturno</button>
-            <span style="color: white; font-weight: bold;">PT</span> | 
-            <a href="en/geovana.html" style="color: white; font-weight: bold; text-decoration: underline;">EN</a>
+
+        <div class="menu-actions">
+            <button class="btn-tema" onclick="toggleTema()" aria-label="Alternar tema">
+                🌙 <span>Noturno</span>
+            </button>
+            <div class="lang-switch" role="group" aria-label="Selecionar idioma">
+                <span class="active">PT</span>
+                <a href="en/geovana.html">EN</a>
+            </div>
         </div>
     </nav>
 </header>
 
 <main>
 
-    <section class="inicio">
-
-        <h2>Geovana</h2>
-
-        <h3 id="nascimento">Meu Nascimento — Geovana</h3>
-
-        <p>
-            Eu me lembro com muito carinho do dia em que Geovana nasceu.
-            Foi um momento de muita alegria e emoção para toda a família.
-            Sua chegada trouxe felicidade e marcou o início de uma nova fase
-            em nossas vidas.
+    <!-- ========== CABEÇALHO DA PÁGINA ========== -->
+    <section class="pagina-integrante-header">
+        <div class="integrante-badge">Grupo 11 · Integrante</div>
+        <h1 class="integrante-nome">Geovana</h1>
+        <p class="integrante-subtitulo">
+            Histórias, memórias e perspectivas — contadas a partir de vivências pessoais.
         </p>
+        <nav class="indice-integrante" aria-label="Ir para seção">
+            <a href="#nascimento">Nascimento</a>
+            <a href="#trajetoria">Trajetória</a>
+            <a href="#fato-historico">Fato Histórico</a>
+            <a href="#momento-atual">Momento Atual</a>
+            <a href="#perspectivas">Perspectivas</a>
+            <a href="#municipio">Município</a>
+            <a href="#bairro">Bairro</a>
+        </nav>
+    </section>
 
-        <p>
-            Desde aquele dia, acompanhei seu crescimento, suas descobertas
-            e seus momentos especiais. É muito emocionante lembrar de quando
-            Geovana era pequena e perceber tudo o que ela já viveu e conquistou.
-        </p>
+    <!-- ========== CONTEÚDO ========== -->
+    <section class="pagina-integrante-conteudo">
 
-        <p>
-            Seu nascimento é uma lembrança que guardo com muito carinho.
-            Tenho muito orgulho de Geovana e fico feliz por poder acompanhar
-            sua história e fazer parte de sua vida.
-        </p>
+        <article class="bloco-historia" id="nascimento">
+            <span class="bloco-icone">🌱</span>
+            <h2>Meu Nascimento</h2>
+            <p>
+                Eu me lembro com muito carinho do dia em que Geovana nasceu.
+                Foi um momento de muita alegria e emoção para toda a família.
+                Sua chegada trouxe felicidade e marcou o início de uma nova fase
+                em nossas vidas.
+            </p>
+            <p>
+                Desde aquele dia, acompanhei seu crescimento, suas descobertas
+                e seus momentos especiais. É muito emocionante lembrar de quando
+                Geovana era pequena e perceber tudo o que ela já viveu e conquistou.
+            </p>
+            <p>
+                Seu nascimento é uma lembrança que guardo com muito carinho.
+                Tenho muito orgulho de Geovana e fico feliz por poder acompanhar
+                sua história e fazer parte de sua vida.
+            </p>
+        </article>
 
-        <h3 id="trajetoria">Trajetória Escolar</h3>
+        <article class="bloco-historia" id="trajetoria">
+            <span class="bloco-icone">📚</span>
+            <h2>Trajetória Escolar</h2>
+            <p>
+                A trajetória escolar é formada por diferentes momentos de
+                aprendizado, descobertas e desafios. Durante essa caminhada,
+                Geovana passou por experiências importantes que contribuíram
+                para seu crescimento pessoal e acadêmico.
+            </p>
+        </article>
 
-        <p>
-            A trajetória escolar é formada por diferentes momentos de
-            aprendizado, descobertas e desafios. Durante essa caminhada,
-            Geovana passou por experiências importantes que contribuíram
-            para seu crescimento pessoal e acadêmico.
-        </p>
+        <article class="bloco-historia" id="fato-historico">
+            <span class="bloco-icone">🌍</span>
+            <h2>Fato Histórico</h2>
+            <p>
+                Ao longo da história, diversos acontecimentos marcaram a sociedade
+                e influenciaram a forma como vivemos atualmente. Conhecer esses
+                fatos é importante para compreender melhor o mundo e a sociedade
+                em que estamos inseridos.
+            </p>
+        </article>
 
-        <h3 id="fato-historico">Fato Histórico</h3>
+        <article class="bloco-historia" id="momento-atual">
+            <span class="bloco-icone">✨</span>
+            <h2>Momento Atual</h2>
+            <p>
+                Atualmente, estou vivendo uma fase de adaptação e descobertas.
+                Mudanças na rotina escolar trouxeram novos desafios, mas também
+                oportunidades de aprender coisas diferentes e conhecer pessoas
+                novas.
+            </p>
+        </article>
 
-        <p>
-            Ao longo da história, diversos acontecimentos marcaram a sociedade
-            e influenciaram a forma como vivemos atualmente. Conhecer esses
-            fatos é importante para compreender melhor o mundo e a sociedade
-            em que estamos inseridos.
-        </p>
+        <article class="bloco-historia" id="perspectivas">
+            <span class="bloco-icone">🚀</span>
+            <h2>Perspectivas Futuras</h2>
+            <p>
+                Para o futuro, pretendo continuar estudando e fazer uma faculdade.
+                Tenho interesse em duas áreas: <strong>Moda</strong> e
+                <strong>Direito</strong>. Na Moda, vejo a possibilidade de expressar
+                minha criatividade. No Direito, me identifico com a ideia de defender
+                os direitos das pessoas.
+            </p>
+            <p>
+                Ainda estou decidindo qual caminho seguir, mas sei que quero
+                construir um futuro com estabilidade e realização pessoal.
+            </p>
+        </article>
 
-        <h3 id="momento-atual">Momento Atual</h3>
-        <p>
-            Atualmente, estou vivendo uma fase de adaptação e descobertas.
-            Mudanças na rotina escolar trouxeram novos desafios, mas também
-            oportunidades de aprender coisas diferentes e conhecer pessoas
-            novas.
-        </p>
+        <article class="bloco-historia" id="municipio">
+            <span class="bloco-icone">🏙️</span>
+            <h2>Município</h2>
+            <p>
+                Moro em <strong>Toledo</strong>, no Paraná, município conhecido por
+                sua forte presença na agricultura e na produção de alimentos. A cidade
+                é um importante polo agroindustrial da região oeste do estado e abriga
+                diversas empresas do setor alimentício.
+            </p>
+            <p>
+                O Parque Ecológico Diva Paim Barth é um dos principais pontos
+                turísticos da cidade, com trilhas, pistas de caminhada, aquário
+                municipal e jardim zoobotânico. Além disso, Toledo tem uma economia
+                forte voltada ao agronegócio e uma cultura diversificada, resultado
+                da influência de diferentes povos que colonizaram a região.
+            </p>
+        </article>
 
-        <h3 id="perspectivas">Perspectivas futuras</h3>
-        <p>
-            Para o futuro, pretendo continuar estudando e fazer uma faculdade.
-            Tenho interesse em duas áreas: Moda e Direito. Na Moda, vejo a
-            possibilidade de expressar minha criatividade. No Direito, me
-            identifico com a ideia de defender os direitos das pessoas.
-        </p>
-        <p>
-            Ainda estou decidindo qual caminho seguir, mas sei que quero
-            construir um futuro com estabilidade e realização pessoal.
-        </p>
+        <article class="bloco-historia" id="bairro">
+            <span class="bloco-icone">🏡</span>
+            <h2>Bairro</h2>
+            <p>
+                Morar no <strong>Jardim Miotto</strong>, um loteamento novo aqui em
+                Toledo, é acompanhar de perto o crescimento da cidade. Por ser um
+                bairro planejado e recente, ele traz uma estrutura moderna, com ruas
+                largas, asfalto novo e um ambiente super tranquilo e familiar.
+            </p>
+            <p>
+                Gosto de morar aqui porque é um lugar onde me sinto bem, com fácil
+                acesso ao centro e a outros pontos importantes da cidade. Faz parte
+                da minha rotina e da minha história.
+            </p>
+        </article>
 
-        <h3 id="municipio">Município</h3>
-        <p>
-            Moro em Toledo, no Paraná, município conhecido por sua forte
-            presença na agricultura e na produção de alimentos. A cidade é
-            um importante polo agroindustrial da região oeste do estado e
-            abriga diversas empresas do setor alimentício.
-        </p>
-        <p>
-             O parque é um dos principais pontos turísticos da cidade, com
-            trilhas, pistas de caminhada, aquário municipal e jardim
-            zoobotânico. Além disso, Toledo tem uma economia forte voltada
-            ao agronegócio e uma cultura diversificada, resultado da
-            influência de diferentes povos que colonizaram a região.
-        </p>
-
-        <h3 id="bairro">Bairro</h3>
-        <p>
-            Morar no Jardim Miotto, um loteamento novo aqui em Toledo, é acompanhar de perto o crescimento da cidade. Por ser um bairro planejado e recente, ele traz uma estrutura moderna, com ruas largas, asfalto novo e um ambiente super tranquilo e familiar.
-        </p>
-        
-        <p>
-            Gosto de morar aqui porque é um lugar onde me sinto bem, com
-            fácil acesso ao centro e a outros pontos importantes da cidade.
-            Faz parte da minha rotina e da minha história.
-        </p>
-
-        <div class="integrantes">
-            <a href="index.html">← Voltar para o início</a>
+        <div class="voltar-inicio">
+            <a href="index.html" class="btn-cta">← Voltar para o início</a>
         </div>
 
     </section>
 
 </main>
-<footer>
-    <p>Grupo 11 - Projeto Integrador 2026-B | Geovana Black</p>
+
+<footer class="site-footer">
+    <div class="footer-grid">
+        <div>
+            <h4>Diverse MAIS</h4>
+            <p>Projeto Integrador — Grupo 11</p>
+        </div>
+        <div>
+            <h4>Integrantes</h4>
+            <p>Heloisa Farias · Leticia Reis · Geovana Black</p>
+        </div>
+        <div>
+            <h4>Informações</h4>
+            <p>PI 2026-B · HTML e CSS</p>
+            <p>Toledo — PR · 2026</p>
+        </div>
+    </div>
+    <p class="footer-copy">© 2026 Grupo 11. Todos os direitos reservados.</p>
 </footer>
 
 </body>
